@@ -1,13 +1,13 @@
 const messages = [
-"Estas Segura?",
-"Realmente segurta?",
-"Estas bien?",
-"Por favoooor",
-"!Piensalo bien!",
-"Si dices que no me pondre mal :(",
+"Ño quieres?",
+"Segurita?",
+"Por fa?",
+"Di que si",
+"!No te importo!",
+"Ya no me daras chichi :(",
 "Estare muy triste :(",
-"Esta bien, dejare de preguntar",
-"Es broma, di si por favor! 😍",
+"Esta bien ño pregunto",
+"Era pa ver si tabas atenta di que chii! 😍",
 ]
 
 let mesaggeindex = 0;
